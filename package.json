@@ -1,0 +1,25 @@
+{
+	"name": "@osmoramails/plugin-storage-r2",
+	"version": "1.0.1",
+	"private": true,
+	"type": "module",
+	"exports": {
+		".": "./src/index.ts",
+		"./platform": "./src/platform.ts"
+	},
+	"osmoramails": {
+		"id": "storage-r2",
+		"name": "Cloudflare R2",
+		"description": "Object storage in an R2 bucket bound to the Worker.",
+		"kind": "provider",
+		"legacy": true,
+		"requires": [],
+		"osmoramails": ">=0.1.0",
+		"capabilities": [],
+		"repository": "Osmora-Capital/plugin-storage-r2"
+	},
+	"dependencies": {
+		"@osmoramails/plugin-sdk": "*"
+	},
+	"license": "SEE LICENSE IN LICENSE"
+}
